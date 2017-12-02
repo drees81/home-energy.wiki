@@ -1,4 +1,4 @@
 Welcome to the home-energy wiki!
 
 ## Reference Material
-https://www.kompf.de/cplus/emeocv.html#rotation
+[OpenCV Praxis: OCR für den Stromzähler](https://www.kompf.de/cplus/emeocv.html)
